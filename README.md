@@ -67,4 +67,12 @@ Repositories I keep in my workspace to explore ideas and learn from open-source 
 
 ---
 
-<div align="center"><sub>Engineering solutions, one commit at a time.</sub></div>
+<div align="center">
+
+[![Validate profile assets](https://github.com/Castafiorest/Castafiorest/actions/workflows/validate-profile.yml/badge.svg?branch=main)](https://github.com/Castafiorest/Castafiorest/actions/workflows/validate-profile.yml)
+
+[Maintenance guide](MAINTENANCE.md) · [Achievements](https://github.com/Castafiorest?tab=achievements) · [Profile source](https://github.com/Castafiorest/Castafiorest)
+
+<sub>Engineering solutions, one commit at a time.</sub>
+
+</div>
