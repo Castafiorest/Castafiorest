@@ -5,6 +5,16 @@
   <a href="https://github.com/Castafiorest?tab=overview"><img alt="GitHub activity" src="https://img.shields.io/badge/VIEW-ACTIVITY-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
+    <img alt="Contribution snake animation" src="assets/snake-dark.svg" width="100%" />
+  </picture>
+  <br />
+  <a href="https://github.com/Castafiorest?tab=overview">View my GitHub contributions and activity</a>
+</div>
+
 ## 01 / About me
 
 **Document Controller by profession. Developer by curiosity.**
@@ -52,18 +62,6 @@ Repositories I keep in my workspace to explore ideas and learn from open-source 
 - Prefer explicit requirements, small milestones, and repeatable tests.
 - Keep secrets private and deployment reproducible.
 - Use AI as a collaborator, not a substitute for engineering judgment.
-
-## 06 / GitHub activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
-    <img alt="Contribution snake animation" src="assets/snake-dark.svg" width="100%" />
-  </picture>
-  <br />
-  <a href="https://github.com/Castafiorest?tab=overview">View my GitHub contributions and activity</a>
-</div>
 
 ---
 
