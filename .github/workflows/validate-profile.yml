@@ -1,0 +1,28 @@
+name: Validate profile assets
+on:
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'assets/**'
+      - 'scripts/validate_profile.py'
+      - '.github/workflows/validate-profile.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'assets/**'
+      - 'scripts/validate_profile.py'
+      - '.github/workflows/validate-profile.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate local image references and SVG syntax
+        run: python3 scripts/validate_profile.py
